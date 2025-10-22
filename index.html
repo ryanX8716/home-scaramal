@@ -1,74 +1,51 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Barbearia Alura</title>
-    <link rel="stylesheet" href="reset.css">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Conflitos Ambientais e de Saúde</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        nav { margin-bottom: 20px; }
+        nav a { margin-right: 15px; text-decoration: none; color: blue; }
+        section { display: none; }
+        section.active { display: block; }
+    </style>
+    <script>
+        function showPage(pageId) {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => section.classList.remove('active'));
+            document.getElementById(pageId).classList.add('active');
+        }
+    </script>
 </head>
 <body>
-    
-    <header>
-			<div class="caixa">
-				<h1><img src="img\logo.png" alt="Logo da Barbearia Alura"></h1>
+    <h1>Conflitos Ambientais e de Saúde</h1>
+    <nav>
+        <a href="#" onclick="showPage('problema')">Problema</a>
+        <a href="#" onclick="showPage('solucao')">Solução</a>
+        <a href="#" onclick="showPage('rentabilidade')">Rentabilidade</a>
+        <a href="#" onclick="showPage('concorrentes')">Concorrentes</a>
+    </nav>
 
-				<nav>
-					<ul>
-						<li><a href="index.html">Home</a></li>
-						<li><a href="produtos.html">Produtos</a></li>
-						<li><a href="contato.html">Contato</a></li>
-					</ul>
-				</nav>
-			</div>
-		</header>
+    <section id="problema" class="active">
+        <h2>Problema</h2>
+        <p>Os conflitos ambientais e de saúde envolvem questões como poluição do ar e água, desmatamento, mudanças climáticas e doenças relacionadas ao meio ambiente, como alergias, câncer e problemas respiratórios. Esses conflitos surgem de atividades industriais, urbanização descontrolada e falta de regulamentação, levando a disputas entre comunidades, governos e empresas. Exemplos incluem contaminação de rios por indústrias químicas, que causam doenças crônicas em populações locais, e conflitos por recursos naturais em áreas de mineração.</p>
+    </section>
 
-        <main>
-            
-            <img src="img/banner.jpg" alt="" class="banner">
-            
-            <section class="principal">
-                
-                <h2 class="titulo-principal">Sobre a Barbearia Alura</h2>
-                <img src="img/utensilios.jpg" class="utensilios" alt="Utensilios de um barbeiro.">
-                <p>Localizada no coração da cidade a <strong>Barbearia Alura</strong> traz para o mercado o que há de melhor para o seu cabelo e barba. 
-                    Fundada em 2019, a Barbearia Alura já é destaque na cidade e conquista novos clientes a cada dia.</p>
-                    
-                    <p id="missao"><em>Nossa missão é: <strong>"Proporcionar auto-estima e qualidade de vida aos clientes"</strong>.</em></p>
-                    
-                    <p>Oferecemos profissionais experientes e antenados às mudanças no mundo da moda. 
-                        O atendimento possui padrão de excelência e agilidade, garantindo qualidade e satisfação dos nossos clientes.</p>
-                        
-                    </section>
-                    <section class="mapa">
-                        <h3 class="titulo-principal">Nosso estabelecimento</h3>
-                        <p>Nosso estabelecimento está localizado no coração da cidade.</p>
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3623.0792525503884!2d-51.766129181434025!3d-24.75847170000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ee96b38fbc2667%3A0x510f9db8d32f6ca1!2sR.%20Jo%C3%A3o%20Gon%C3%A7alves%20Padilha%2C%20151%20-%20Centro%2C%20Pitanga%20-%20PR%2C%2085200-000!5e0!3m2!1spt-BR!2sbr!4v1747996525299!5m2!1spt-BR!2sbr" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                        <div class="mapa-conteudo">
-                        </div>
-                    </section>
-                    <section class="beneficios">
-                        <h2 class="titulo-principal">Benefícios</h2>
-                       <div class="conteudo-benificios">
+    <section id="solucao">
+        <h2>Solução</h2>
+        <p>Para resolver esses conflitos, é possível implementar tecnologias sustentáveis, como energias renováveis (solar e eólica) para reduzir emissões, sistemas de tratamento de água e ar, e políticas de conservação, como reflorestamento e regulamentações ambientais rigorosas. Além disso, educação comunitária, monitoramento contínuo e parcerias público-privadas podem ajudar a mitigar riscos à saúde, promovendo diagnósticos precoces e vacinas para doenças ambientais. Soluções inovadoras incluem apps de monitoramento ambiental e programas de compensação para comunidades afetadas.</p>
+    </section>
 
-                           <ul>
-                               <li class="itens">Atendimento aos Clientes</li>
-                               <li class="itens">Espaço diferenciado</li>
-                               <li class="itens">Localização</li>
-                               <li class="itens">Profissionais Qualificados</li>
-                               <li class="itens">Pontualidade</li>
-                               <li class="itens">Limpeza</li>
-                            </ul>
-                            
-                            <img src="img/beneficios.jpg" alt="" class="imagembeneficios">
-                        </div>
-                        <iframe width="560" height="315" src="https://www.youtube.com/embed/wcVVXUV0YUY?si=zLLpPGud9hLbcWtR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                    </section>
-            </main> 
-        <footer>
-			<img src="img/logo-branco.png" alt="Logo da Barbearia Alura">
-			<p class="copyright">&copy; Copyright Barbearia Alura - 2019</p>
-		</footer>
-    </body>
+    <section id="rentabilidade">
+        <h2>Rentabilidade</h2>
+        <p>Os conflitos ambientais e de saúde podem gerar dinheiro por meio de consultorias ambientais, desenvolvimento de tecnologias verdes (como filtros de ar ou sistemas de reciclagem), vendas de produtos sustentáveis e serviços de auditoria para empresas. Empresas podem lucrar com certificações ecológicas, investimentos em energias limpas e programas de saúde preventiva. Por exemplo, startups que criam soluções para purificação de água podem vender patentes ou serviços a governos e indústrias, gerando receita recorrente. Além disso, fundos de investimento em sustentabilidade atraem capital para projetos rentáveis.</p>
+    </section>
+
+    <section id="concorrentes">
+        <h2>Concorrentes</h2>
+        <p>No mercado de conflitos ambientais e de saúde, concorrentes incluem empresas como a Environmental Protection Agency (EPA) nos EUA, organizações como Greenpeace e WWF, que focam em advocacy e soluções globais. Empresas privadas como a Siemens (tecnologias verdes) e a Pfizer (saúde ambiental) competem em soluções tecnológicas. Startups como a Ecosphere Technologies (tratamento de água) e consultorias como a McKinsey (assessoria sustentável) são rivais. No Brasil, organizações como o Instituto Brasileiro do Meio Ambiente (IBAMA) e empresas locais de energia renovável, como a AES Brasil, disputam espaço.</p>
+    </section>
+</body>
 </html>
